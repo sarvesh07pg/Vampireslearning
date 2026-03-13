@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vampires</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0a0a0f;
+    color: #e5e5e5;
+}
+
+/* Neon Glow Utility */
+.glow {
+    color: #ff0202;
+    text-shadow: 0 0 10px #750404, 0 0 20px #750404;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10,10,15,0.9);
+    border-bottom: 1px solid #111;
+    z-index: 1000;
+}
+
+nav h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 800;
+    color: #ff0202;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #aaa;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff0202;
+}
+
+/* SECTIONS */
+section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.hero {
+    padding-top: 140px;
+}
+
+.hero h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 42px;
+}
+
+.hero p {
+    margin-top: 15px;
+    color: #888;
+    font-size: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    border: 1px solid #ff0202;
+    color: #ff0202;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ff0202;
+    color: #000;
+    box-shadow: 0 0 15px #ff0202;
+}
+
+/* SERVICES */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #111118;
+    border: 1px solid #1f1f2e;
+    padding: 25px;
+    width: 260px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border: 1px solid #ff0202;
+    box-shadow: 0 0 20px rgb(255, 0, 0);
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 12px;
+    color: #ff0202;
+}
+
+.card p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* CONTACT */
+.contact-info {
+    margin-top: 15px;
+    color: #aaa;
+    line-height: 1.6;
+}
+
+/* FORM */
+iframe {
+    width: 100%;
+    max-width: 700px;
+    height: 550px;
+    border: 1px solid #ff0202;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0f0f15;
+    color: #555;
+    font-size: 13px;
+    border-top: 1px solid #111;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Vampires Technologies</h2>
+    <ul>
+        <li><a href=""></a></li>
+        <li><a href=""></a></li>
+    
+    </ul>
+    
+</nav>
+
+<section class="hero">
+    <h1>Welcome to, <span class="glow">Vampires </span></h1>
+    <p>We burn the Roadmap and build our own cuz we are the Vampires</p>
+    <a href="#contact" class="btn">Start Learning Today with us</a>
+</section>
+
+<section id="services">
+    <h2 class="glow">WHAT DO YOU WANT TO LEARN BUILDING TODAY ?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Custom Designed PCB </h3>
+            <p>Advanced circuit design & high-precision PCB layouts for robotics and embedded systems.</p>
+        </div>
+
+        <div class="card">
+            <h3>3D Model</h3>
+            <p>Mechanical design & parametric modeling for next-gen product development.</p>
+        </div>
+        <div class="card">
+            <h3>IOT Projects</h3>
+            <p>Build IOT projects for your final year projects or Science Exhibitions</p>
+        </div>
+
+
+        <div class="card">
+            <h3>Websites</h3>
+            <p>Modern high-performance websites engineered for startups and tech businesses.</p>
+        </div>
+        <div class="card">
+            <h3> Proffesional Line Follower </h3>
+            <p>Build a Proffesional Line Follower for Proffesional Races</p>
+        </div>
+        <div class="card">
+            <h3> Ethical Hacking Devices (only for cybersecurity) </h3>
+            <p>Build tools for Ethical Hacking to protect your servers from hacking your data</p>
+        </div>
+        
+    </div>
+</section>
+
+<section id="contact">
+    
+    </div>
+
+    <h3 style="margin-top:30px;" class="glow">Start Learning with us by filling the form</h3>
+
+    <!-- Replace with your Google Form link -->
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdbE79o3hV-w280sUeh0ekA-FIb7JTjGiQxVB4Iiq623_kMrQ/viewform?usp=publish-editor">
+        Loading…
+    </iframe>
+</section>
+
+<footer>
+    © 2026 Vampires | Sucking the Problems <br> <BR>For any Query contact us on <br><a href="https://gmail.com" rel="gmail" style="color:#555;">sarveshrokade0707@gmail.com
+</footer>
+</a> 
+</footer>
+
+</body>
+</html>
